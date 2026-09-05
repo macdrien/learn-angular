@@ -1,0 +1,17 @@
+<h1>{{ appTitle() }}</h1>
+<p>Servings: {{ servings() }}</p>
+<h2>{{ recipe().name }}</h2>
+<p>{{ recipe().description }}</p>
+<h3>Ingredients:</h3>
+<ul>
+    <li>{{ recipe().ingredients[0].name }}: {{ adjustedIngredients()[0] }}{{ recipe().ingredients[0].unit }}</li>
+    <li>{{ recipe().ingredients[1].name }}: {{ adjustedIngredients()[1] }}{{ recipe().ingredients[1].unit }}</li>
+</ul>
+
+<button (click)="previousRecipe()">Previous</button>
+<button (click)="nextRecipe()">Next</button>
+
+<button (click)="updateServing(-1)">Less servings</button>
+<button (click)="updateServing(1)">More servings</button>
+
+<img [src]="recipe().imgUrl" [alt]="recipe().name" width="500px" />

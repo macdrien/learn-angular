@@ -1,10 +1,1 @@
-<h1>{{ appTitle() }}</h1>
-<p>Servings: {{ servings() }}</p>
-<h2>{{ recipe().name }}</h2>
-<p>{{ recipe().description }}</p>
-
-<button (click)="previousRecipe()">Previous</button>
-<button (click)="nextRecipe()">Next</button>
-
-<button (click)="updateServing(-1)">Less servings</button>
-<button (click)="updateServing(1)">More servings</button>
+<app-recipe-list/>
